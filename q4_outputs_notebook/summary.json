@@ -1,0 +1,11 @@
+{
+  "overall_psnr": 25.791846001328334,
+  "overall_ssim": 0.7002829055819246,
+  "best_val_loss": 0.041969019422928494,
+  "splits": {
+    "train": 960,
+    "val": 120,
+    "test": 120
+  },
+  "device": "mps"
+}

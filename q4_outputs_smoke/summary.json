@@ -1,0 +1,14 @@
+{
+  "train_time_sec": 2.715376138687134,
+  "best_val_loss": 0.09244582056999207,
+  "overall": {
+    "overall_psnr": 15.703503396081809,
+    "overall_ssim": 0.4876292447249095
+  },
+  "splits": {
+    "train": 20,
+    "val": 2,
+    "test": 2
+  },
+  "device": "cpu"
+}
